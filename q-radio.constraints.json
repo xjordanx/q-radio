@@ -1,0 +1,351 @@
+{
+  "invariants": {
+    "layers": "57b1ba845efa974a5c0d28fd32fae6972aae27350f72890b4e15bc096b6c4b72",
+    "stackup": "3bda13e6175e056901587d609b2f5bcf6d1a557ce44b85be473b04cffa59b59e",
+    "general": "dd50619e757cf93a3cbee47ac3a376e01d572906de76466ea791f370736eb314",
+    "edge_cuts": "0eabeedb23ec43a28b04692ad7a7b98ccd5ebc3a5a420e059273057e27f59b1e",
+    "footprint_pad_net_identity": "e9e8c9cba416ad18c752c2b11885e9c83b2854984377dfa2fd676dcff35ab878",
+    "footprint_count": 514
+  },
+  "connector_exceptions": [
+    "P1",
+    "P2",
+    "P20",
+    "P22",
+    "P28",
+    "P3",
+    "J1",
+    "D2",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "SW1",
+    "SW2",
+    "R7",
+    "R18",
+    "R19",
+    "R30",
+    "R49",
+    "R50",
+    "R72",
+    "R73",
+    "R74",
+    "R75",
+    "R76",
+    "R125"
+  ],
+  "rf_nets": [
+    "Net-(D1-A1)",
+    "Net-(D14-K)",
+    "Net-(U14-ANT)",
+    "Net-(U40-RFIN)",
+    "Net-(U40-RFOUT)",
+    "Net-(C50-Pad2)",
+    "/RF Front End/AMP_BYPASS",
+    "/RF Front End/RX_AMP_IN",
+    "/RF Front End/RX_AMP_OUT",
+    "/RF Front End/TX_AMP_IN",
+    "/RF Front End/TX_AMP_OUT",
+    "/Image Reject Filters/RF",
+    "/IF Transceiver/MIX_BYPASS",
+    "/IF Transceiver/RX_MIX_OUT",
+    "/IF Transceiver/TX_MIX_IN",
+    "Net-(FL2-IN)",
+    "Net-(FL3-IN)",
+    "/IF Transceiver/TXIF",
+    "/IF Transceiver/RXIF",
+    "/IF Transceiver/TUNE",
+    "/IF Transceiver/CPOUT",
+    "/Clock Generator/MIX_CLK",
+    "/Image Reject Filters/RX_MIX_IN",
+    "/Image Reject Filters/TX_MIX_OUT",
+    "Net-(U25-RFIN)",
+    "Net-(U25-RFOUT)",
+    "Net-(U38-RFIN)",
+    "Net-(U38-RFOUT)",
+    "Net-(C211-Pad2)",
+    "Net-(U9-RF1)",
+    "Net-(U5-RF1)",
+    "/Mixer/MIX_OUT",
+    "/Mixer/MIX_IN",
+    "/Mixer/REF_IN",
+    "Net-(T2-S1)",
+    "Net-(T1-S1)",
+    "Net-(U1-RF3)",
+    "Net-(U1-RF4)",
+    "Net-(U9-RF3)",
+    "Net-(C101-Pad1)",
+    "Net-(C101-Pad2)",
+    "Net-(C103-Pad2)",
+    "Net-(C54-Pad1)",
+    "Net-(C56-Pad1)",
+    "Net-(C188-Pad1)",
+    "Net-(C67-Pad1)",
+    "/IF Transceiver/IF"
+  ],
+  "differential_pairs": [
+    {
+      "positive_net_name": "/ADC, DAC/AA_BYPASS_I+",
+      "negative_net_name": "/ADC, DAC/AA_BYPASS_I-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/AA_BYPASS_Q+",
+      "negative_net_name": "/ADC, DAC/AA_BYPASS_Q-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/IA+",
+      "negative_net_name": "/ADC, DAC/IA-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/ID+",
+      "negative_net_name": "/ADC, DAC/ID-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/QA+",
+      "negative_net_name": "/ADC, DAC/QA-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/QD+",
+      "negative_net_name": "/ADC, DAC/QD-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/RXBB.I+",
+      "negative_net_name": "/ADC, DAC/RXBB.I-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/RXBB.Q+",
+      "negative_net_name": "/ADC, DAC/RXBB.Q-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/TXBB.I+",
+      "negative_net_name": "/ADC, DAC/TXBB.I-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/ADC, DAC/TXBB.Q+",
+      "negative_net_name": "/ADC, DAC/TXBB.Q-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/IF Transceiver/RXIF+",
+      "negative_net_name": "/IF Transceiver/RXIF-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/IF Transceiver/RXIF_BALUN+",
+      "negative_net_name": "/IF Transceiver/RXIF_BALUN-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/IF Transceiver/TXIF+",
+      "negative_net_name": "/IF Transceiver/TXIF-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/IF Transceiver/TXIF_BALUN+",
+      "negative_net_name": "/IF Transceiver/TXIF_BALUN-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/Microcontroller/USB_DATA.D+",
+      "negative_net_name": "/Microcontroller/USB_DATA.D-",
+      "differential_impedance": "90",
+      "single_ended_impedance": "45",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/Mixer/MIX_IN+",
+      "negative_net_name": "/Mixer/MIX_IN-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/Mixer/MIX_OUT+",
+      "negative_net_name": "/Mixer/MIX_OUT-",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "/USB/D+",
+      "negative_net_name": "/USB/D-",
+      "differential_impedance": "90",
+      "single_ended_impedance": "45",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "Net-(U34-D2+)",
+      "negative_net_name": "Net-(U34-D2-)",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "Net-(U35-D1+)",
+      "negative_net_name": "Net-(U35-D1-)",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "Net-(L23-Pad1)",
+      "negative_net_name": "Net-(L24-Pad1)",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "Net-(U8-D2+)",
+      "negative_net_name": "Net-(U8-D2-)",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "Net-(U3-D1+)",
+      "negative_net_name": "Net-(U3-D1-)",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    },
+    {
+      "positive_net_name": "Net-(L21-Pad1)",
+      "negative_net_name": "Net-(L22-Pad1)",
+      "differential_impedance": "100",
+      "single_ended_impedance": "50",
+      "frequency": "1"
+    }
+  ],
+  "local_analog_nets": [
+    "Net-(T1-S2)",
+    "Net-(T2-S2)",
+    "Net-(C78-Pad2)",
+    "Net-(C192-Pad2)",
+    "Net-(L6-Pad1)",
+    "Net-(C198-Pad2)",
+    "Net-(C202-Pad2)",
+    "Net-(C203-Pad1)",
+    "Net-(C191-Pad1)",
+    "Net-(C195-Pad1)",
+    "Net-(C207-Pad1)",
+    "Net-(C210-Pad1)",
+    "Net-(C139-Pad1)",
+    "/ADC, DAC/REFP",
+    "/ADC, DAC/REFN",
+    "Net-(C202-Pad1)",
+    "Net-(C203-Pad2)"
+  ],
+  "local_power_nets": [
+    "Net-(U21-SW1)",
+    "Net-(U21-SW2)",
+    "Net-(Q3-D)",
+    "Net-(Q6-D)",
+    "Net-(D11-K)",
+    "Net-(D13-A)",
+    "/Microcontroller/VBUS_SAFE",
+    "Net-(D10-A)",
+    "/RF Front End/BIAS",
+    "Net-(D15-K)",
+    "Net-(Q1B-D)"
+  ],
+  "plane_power_nets": [
+    "+1V2",
+    "+2V5",
+    "+5V",
+    "/FPGA/VCCPLL",
+    "/Microcontroller/VBAT",
+    "/Power/VBUS",
+    "/Power/VIN",
+    "1V2FPGA",
+    "2V5FPGA",
+    "2V5RF",
+    "3V3AUX",
+    "3V3CLK",
+    "3V3FPGA",
+    "3V3LED",
+    "VAA",
+    "VCC"
+  ],
+  "clock_nets": [
+    "/ADC, DAC/AFE_CLK",
+    "/Clock Generator/AUX_CLK1",
+    "/Clock Generator/AUX_CLK2",
+    "/Clock Generator/CLK0",
+    "/Clock Generator/CLK1",
+    "/Clock Generator/CLK2",
+    "/Clock Generator/CLK3",
+    "/Clock Generator/CLK4",
+    "/Clock Generator/CLK5",
+    "/Clock Generator/CLK6",
+    "/Clock Generator/CLK7",
+    "/Clock Generator/CLKIN",
+    "/Clock Generator/FPGA_CLK",
+    "/Clock Generator/MCU_CLK",
+    "/Clock Generator/P1",
+    "/Clock Generator/P1_CLKIN",
+    "/Clock Generator/P2",
+    "/Clock Generator/P22_CLKIN",
+    "/Clock Generator/P2_5",
+    "/Clock Generator/SCT_CLK",
+    "/Clock Generator/TRIGGER.IN",
+    "/Clock Generator/TRIGGER.OUT",
+    "/Clock Generator/XA",
+    "/Clock Generator/XCVR_CLK",
+    "/IF Transceiver/XTAL",
+    "Net-(C115-Pad1)",
+    "Net-(R108-Pad2)",
+    "Net-(U30-Pad4)",
+    "Net-(U33-A)",
+    "Net-(X1-OUT)"
+  ],
+  "source": "build\\codex-layout\\work\\q-radio.kicad_pcb",
+  "output": "build\\codex-layout\\work\\q-radio.kicad_pcb",
+  "mixed_bias_requirements": {
+    "Net-(D15-K)": "Keep D15.1-to-C69.1 short, 0.3556mm F.Cu with nearby C69 ground-plane tap; remote decoupled DC feed may change signal layers."
+  },
+  "revision": "User revised areas and no via-in-pad, 2026-09-24",
+  "via_diameter_mm": 0.4064,
+  "via_drill_mm": 0.2032,
+  "no_added_via_pad_overlap": true,
+  "routing_style_preference": "octilinear; any-angle only where required",
+  "rf_pair_external_clearance_preference": "2 to 3 times trace width where possible; retain pair internal gap"
+}

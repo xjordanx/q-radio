@@ -17,3 +17,14 @@
 #   status:           pending | evaluating | rejected | winner
 #   notes:            free text -- unrouted nets, DRC counts, impressions
 
+
+- quilter_project: "6aff7d0b8189a04ccd96523d"
+  quilter_job: "6b10b3ea7a2465ce2d2238b6"
+  file: "candidates/6b10b3ea/Quilter_Uplink_OneShot_Snapshot_14.zip"
+  sha256: "d28dc0f0a82861ba223d940b6c0e0c9f2a98afffb19f8c67dc3c8004b62c6ddd"
+  downloaded: "2026-12-08"
+  sent_tag: "q-sent/2026-12-07-OneShotAll"
+  schematic_commit: "371d025"
+  imported_to: "quilter/6b10b3ea"
+  status: "evaluating"
+  notes: ""

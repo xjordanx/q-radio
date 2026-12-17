@@ -273,7 +273,7 @@
 		(uuid "9385dc01-0274-4155-bc2a-681655835fdc")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/praline.3dshapes/GuerrillaRF_DFN-6_1.5x1.5x0.45mm.step"
+	(model "${KIPRJMOD}/praline.3dshapes/DFN-6P1.5X1.5.step"
 		(offset
 			(xyz 0 0 0)
 		)

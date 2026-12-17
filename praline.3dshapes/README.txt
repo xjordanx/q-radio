@@ -10,7 +10,7 @@ Sources:
 
 Modelled in Autodesk Fusion from datasheet nominal dimensions (not vendor CAD):
 
- * GuerrillaRF_DFN-6_1.5x1.5x0.45mm.step: GRF2013 datasheet Release A, page 15 (package "Electronic Component", leads "Nickel")
+ * DFN-6P1.5X1.5.step: GRF2013 datasheet Release A, page 15 (package "Electronic Component", leads "Nickel")
 
 Generated with CadQuery from datasheet nominal dimensions (not vendor CAD):
 

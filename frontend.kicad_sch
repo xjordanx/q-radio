@@ -5366,7 +5366,7 @@
 			(uuid "bf21237a-595a-4323-84a7-cfb1478b1bfc")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "P3")
 					(unit 1)
@@ -5480,7 +5480,7 @@
 			(uuid "3c71906d-a3ab-4cd7-939d-a875dd8460cb")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C64")
 					(unit 1)
@@ -5596,7 +5596,7 @@
 			(uuid "ce2124af-39a9-41c3-ba1f-1684a7e5ed98")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C63")
 					(unit 1)
@@ -5711,7 +5711,7 @@
 			(uuid "d319bec8-1169-4e00-9a7c-d9b1be696275")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C161")
 					(unit 1)
@@ -5826,7 +5826,7 @@
 			(uuid "0cd9aa6c-0030-4e96-a511-75d329d99589")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C160")
 					(unit 1)
@@ -6071,7 +6071,7 @@
 			(uuid "361f57d5-455b-4b52-8a99-67c22bd5b674")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C58")
 					(unit 1)
@@ -6184,7 +6184,7 @@
 			(uuid "6fedc6ec-19c3-4a7c-8f91-057ba190d4b7")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C50")
 					(unit 1)
@@ -6298,7 +6298,7 @@
 			(uuid "9a8f2ef6-26db-43f8-8e55-abf84f152985")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C59")
 					(unit 1)
@@ -6412,7 +6412,7 @@
 			(uuid "677968de-9238-424e-9a13-76d074723c90")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C62")
 					(unit 1)
@@ -6527,7 +6527,7 @@
 			(uuid "30f3e65c-254e-4d54-8f41-8aec35f5ed10")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "R36")
 					(unit 1)
@@ -6642,7 +6642,7 @@
 			(uuid "2cd8a4d7-2899-47f2-b85d-53d6ac8c7ceb")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "L13")
 					(unit 1)
@@ -6757,7 +6757,7 @@
 			(uuid "084c05bd-7470-47a6-a322-16f99e1822de")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "C171")
 					(unit 1)
@@ -6835,7 +6835,7 @@
 			(uuid "6e099afb-3a59-4051-87d8-afa9ef3c8d87")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "#PWR0109")
 					(unit 1)
@@ -8544,7 +8544,7 @@
 			(uuid "f14e372e-6937-426a-b50f-287e05f8bb2e")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "U24")
 					(unit 1)
@@ -15303,7 +15303,7 @@
 			(uuid "29653992-f520-4948-9278-6017837c1ae7")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "D10")
 					(unit 1)
@@ -16583,7 +16583,7 @@
 			(uuid "e8ff9b75-9a0d-4a10-b0f9-8a7291c9b07a")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/00000000-0000-0000-0000-0000503bb638"
 					(reference "U14")
 					(unit 1)

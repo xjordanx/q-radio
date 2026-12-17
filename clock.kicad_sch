@@ -6583,7 +6583,7 @@
 			(uuid "0eacd3ed-fd88-4394-8cfc-5779c05ca0f9")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/82363729-914a-4be2-9abc-c6e1e42dff36"
 					(reference "U33")
 					(unit 1)
@@ -10856,7 +10856,7 @@
 			(uuid "5dc0ab71-9d20-452e-a1bf-7f335ef05603")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/82363729-914a-4be2-9abc-c6e1e42dff36"
 					(reference "#PWR0259")
 					(unit 1)
@@ -10983,7 +10983,7 @@
 			(uuid "4305958c-a5e1-439f-b4ef-ec41deb07445")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/82363729-914a-4be2-9abc-c6e1e42dff36"
 					(reference "U31")
 					(unit 1)
@@ -12271,7 +12271,7 @@
 			(uuid "4305958c-a5e1-439f-b4ef-ec41deb07448")
 		)
 		(instances
-			(project ""
+			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/82363729-914a-4be2-9abc-c6e1e42dff36"
 					(reference "U31")
 					(unit 2)

@@ -80,14 +80,6 @@
           ""
         ],
         [
-          "silk_over_copper|174400000|149500000|f7759e93-cfb2-4121-92b4-d4f42307c662|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_overlap|74879591|115650000|49970fdb-4bb8-427a-9d5b-97968fddf1db|6c4bac1d-e022-4305-858a-09fec5765a01",
-          ""
-        ],
-        [
           "silk_overlap|79431104|114096876|49970fdb-4bb8-427a-9d5b-97968fddf1db|ead46d92-3cee-4819-a376-2b1f696cef76",
           ""
         ],
@@ -97,14 +89,6 @@
         ],
         [
           "silk_overlap|84264917|104337265|6e0d7aad-cf96-4a15-8976-97cfe6608f2e|ead46d92-3cee-4819-a376-2b1f696cef76",
-          ""
-        ],
-        [
-          "silk_overlap|89125000|115561996|6c4bac1d-e022-4305-858a-09fec5765a01|9610fdb8-e4c5-4a5e-a98b-fa96c8ce2f40",
-          ""
-        ],
-        [
-          "text_thickness|84275000|119850000|6c4bac1d-e022-4305-858a-09fec5765a01|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -279,7 +263,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "${VERSION}"
     },
     "layer_pairs": [],
     "layer_presets": [
@@ -740,7 +724,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../JLCPCB/gerber_drill/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -753,7 +737,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "..\\JLCPCB\\BOM_CPL\\q-radio-BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -826,13 +810,67 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Substitution",
+          "name": "Substitution",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purpose",
+          "name": "Purpose",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part Number",
+          "name": "Part Number",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Note",
+          "name": "Note",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -874,13 +912,62 @@
       {
         "filename": "q-radio.kicad_sch",
         "name": "q-radio",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "dba4afc6-760f-46cb-a936-032b76448f03"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "dba4afc6-760f-46cb-a936-032b76448f03",
+      "q-radio"
+    ],
+    [
+      "00000000-0000-0000-0000-00005037043e",
+      "Microcontroller"
+    ],
+    [
+      "00000000-0000-0000-0000-000050370666",
+      "IF Transceiver"
+    ],
+    [
+      "00000000-0000-0000-0000-0000503bb638",
+      "RF Front End"
+    ],
+    [
+      "e983c194-621e-40aa-896b-a14f1ba8c8f7",
+      "FPGA"
+    ],
+    [
+      "786d04ae-a477-4586-9df0-2e24f8eeece5",
+      "Mixer"
+    ],
+    [
+      "03930949-b2dd-4151-b892-cf65af2345ca",
+      "ADC, DAC"
+    ],
+    [
+      "82363729-914a-4be2-9abc-c6e1e42dff36",
+      "Clock Generator"
+    ],
+    [
+      "582bbebf-22b2-4cb5-8b91-2c73dca44d28",
+      "Power"
+    ],
+    [
+      "b52297f1-63c0-4931-9c57-b3b41fe2150b",
+      "Switch Control"
+    ],
+    [
+      "6d5f4e7f-ee82-4199-9ff1-858fb0dc14cc",
+      "USB"
+    ],
+    [
+      "ff1d794b-c145-4e84-b14d-8e74ee8b4d43",
+      "Image Reject Filters"
+    ]
+  ],
   "text_variables": {
     "COPYRIGHT": "2022-2024, Great Scott Gadgets and 2026, Quilter.ai",
     "DATE": "2026-12-11",

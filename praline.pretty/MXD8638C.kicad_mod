@@ -252,4 +252,15 @@
 		(uuid "c09ee4d1-c5d6-448d-8227-ad676e27eeae")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/praline.3dshapes/Maxscend_MXD8638C_QFN-9_1.15x1.15x0.45mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -175,4 +175,15 @@
 		(uuid "f00baea2-f6e2-4876-94b7-ac4cb588fa05")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/praline.3dshapes/TDK_TFSZ0605_0.65x0.5x0.25mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

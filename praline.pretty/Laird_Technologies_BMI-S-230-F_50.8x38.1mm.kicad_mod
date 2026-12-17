@@ -713,7 +713,7 @@
 		(uuid "0e88f162-4785-4c20-9795-2a597ac3f8eb")
 	)
 	(embedded_fonts no)
-	(model "${KICAD8_3DMODEL_DIR}/RF_Shielding.3dshapes/Laird_Technologies_BMI-S-230-F_50.8x38.1mm.wrl"
+	(model "${KIPRJMOD}/praline.3dshapes/TE_2118732-2_Shield_Frame_50.8x38.1x5.08mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -721,7 +721,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 180 0 0)
 		)
 	)
 )

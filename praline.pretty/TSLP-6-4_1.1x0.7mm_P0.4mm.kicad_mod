@@ -226,7 +226,7 @@
 		(uuid "59b97f31-d95b-43e0-b572-481cf7b6cc3a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD6_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WQFN-14-1EP_2.5x2.5mm_P0.5mm_EP1.45x1.45mm.wrl"
+	(model "${KIPRJMOD}/praline.3dshapes/FineMade_FM8625H_DFN-6_1.1x0.7x0.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

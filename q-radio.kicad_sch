@@ -4608,7 +4608,7 @@
 				(justify right)
 			)
 		)
-		(pin "TX_MIX_EN" input
+		(pin "~{TX_MIX_EN}" input
 			(at 45.72 149.86 180)
 			(uuid "71191902-19fe-4325-869c-d041d470eacc")
 			(effects
@@ -4960,7 +4960,7 @@
 				(justify left)
 			)
 		)
-		(pin "TX_MIX_EN" output
+		(pin "~{TX_MIX_EN}" output
 			(at 45.72 59.69 180)
 			(uuid "c071c4c3-b886-422b-bf2b-af68c15077a0")
 			(effects

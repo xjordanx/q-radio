@@ -6,6 +6,11 @@ Sources:
  * TE_2118732-2_Shield_Frame_50.8x38.1x5.08mm.step: https://www.te.com/en/product-2118732-2.html (CVM_2118732-2 rev A, unmodified)
  * Nexperia_SOT762-1_DHVQFN-14.step: https://assets.nexperia.com/documents/design-support/SOT762-1.step (unmodified)
  * Nexperia_SOT763-1_DHVQFN-16.step: https://assets.nexperia.com/documents/design-support/SOT763-1.step (unmodified)
+ * infineon-pg-tsnp-8-1-3d-stp-package-en.stp: https://www.infineon.com/package/PG-TSNP-8-1 (v01_00, unmodified; BGS13SN8)
+
+Modelled in Autodesk Fusion from datasheet nominal dimensions (not vendor CAD):
+
+ * GuerrillaRF_DFN-6_1.5x1.5x0.45mm.step: GRF2013 datasheet Release A, page 15 (package "Electronic Component", leads "Nickel")
 
 Generated with CadQuery from datasheet nominal dimensions (not vendor CAD):
 

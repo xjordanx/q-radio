@@ -1125,7 +1125,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "praline:BGB741L7ESD"
+		(symbol "praline:TRF37A73"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1141,7 +1141,7 @@
 					)
 				)
 			)
-			(property "Value" "BGB741L7ESD"
+			(property "Value" "TRF37A73"
 				(at 11.43 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1151,8 +1151,8 @@
 					)
 				)
 			)
-			(property "Footprint" "praline:TSLP-7-1"
-				(at 0 -9.652 0)
+			(property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1162,8 +1162,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BGB741L7ESD-DataSheet-v03_01-EN.pdf?fileId=5546d46265f064ff016638972c994ed7"
-				(at 0 -12.192 0)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/trf37a73.pdf"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1173,8 +1173,8 @@
 					)
 				)
 			)
-			(property "Description" "Pre-matched general purpose LNA MMIC for 50 MHz- 3.5 GHz applications"
-				(at 0 -14.732 0)
+			(property "Description" "6GHz, 12dB RF Gain Block, WSON-8"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1184,7 +1184,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "gain block RF LNA"
+			(property "ki_keywords" "gain block RF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1206,7 +1206,7 @@
 					)
 				)
 			)
-			(symbol "BGB741L7ESD_1_1"
+			(symbol "TRF37A73_1_1"
 				(polyline
 					(pts
 						(xy -5.08 6.35) (xy -5.08 0) (xy -5.08 -6.35) (xy 7.62 0) (xy -5.08 6.35)
@@ -1225,32 +1225,14 @@
 					(name "VCC"
 						(effects
 							(font
-								(size 0.762 0.762)
+								(size 0.508 0.508)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "BIAS"
-						(effects
-							(font
-								(size 0.762 0.762)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
+								(size 0.508 0.508)
 							)
 						)
 					)
@@ -1261,14 +1243,86 @@
 					(name "RFIN"
 						(effects
 							(font
-								(size 0.762 0.762)
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.508 0.508)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name "PWDN"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.508 0.508)
 							)
 						)
 					)
@@ -1279,50 +1333,32 @@
 					(name "RFOUT"
 						(effects
 							(font
-								(size 0.762 0.762)
+								(size 0.508 0.508)
 							)
 						)
 					)
-					(number "4"
+					(number "7"
 						(effects
 							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 7.62 270)
-					(length 3.81)
-					(name "CTRL"
-						(effects
-							(font
-								(size 0.762 0.762)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
+								(size 0.508 0.508)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -7.62 2.54 0)
+					(at -7.62 -5.08 0)
 					(length 2.54)
-					(name "ADJ"
+					(name "NC"
 						(effects
 							(font
-								(size 0.762 0.762)
+								(size 0.508 0.508)
 							)
 						)
 					)
-					(number "6"
+					(number "8"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.508 0.508)
 							)
 						)
 					)
@@ -1333,14 +1369,14 @@
 					(name "GND"
 						(effects
 							(font
-								(size 0.762 0.762)
+								(size 0.508 0.508)
 							)
 						)
 					)
-					(number "7"
+					(number "9"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.508 0.508)
 							)
 						)
 					)
@@ -2334,12 +2370,6 @@
 		(uuid "3e6d7595-2239-4e2d-9ffc-2c948c6a0732")
 	)
 	(junction
-		(at 227.33 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3ef46a8a-d293-413d-943f-c8fe9f080026")
-	)
-	(junction
 		(at 77.47 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2388,24 +2418,6 @@
 		(uuid "6a0a6de4-541e-4f3f-a1e0-da389b37012f")
 	)
 	(junction
-		(at 184.15 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6b6b8a4b-f928-4b25-856a-aa4f0cc06bda")
-	)
-	(junction
-		(at 201.93 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6bc4c44e-f545-4013-977a-1121caa192e5")
-	)
-	(junction
-		(at 181.61 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6cbf8316-e689-4fe4-b840-7681cb080985")
-	)
-	(junction
 		(at 130.81 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2442,12 +2454,6 @@
 		(uuid "81cfe23b-9033-49dc-a35f-989a5826258e")
 	)
 	(junction
-		(at 193.04 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "846b4140-c1ec-4f69-b6b8-691d4407eb59")
-	)
-	(junction
 		(at 143.51 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2470,12 +2476,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "981f7c5d-3e8b-4753-a306-fbbc3f614a6d")
-	)
-	(junction
-		(at 193.04 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9bcbceef-89f8-4247-b205-4886541755de")
 	)
 	(junction
 		(at 101.6 58.42)
@@ -2572,24 +2572,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dac65171-ffbc-4ac7-84e1-1321fe258281")
-	)
-	(junction
-		(at 207.01 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e26eea2c-b2e9-453c-97df-a548d5eecbbe")
-	)
-	(junction
-		(at 193.04 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5845d40-ac92-4fa6-b56c-70b4caef5965")
-	)
-	(junction
-		(at 181.61 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f35c8abd-e821-4cc9-8304-ec9d663f4abb")
 	)
 	(junction
 		(at 233.68 101.6)
@@ -2711,16 +2693,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 92.71) (xy 181.61 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03ceab02-0de2-44b8-a6fa-7b64925e266d")
-	)
-	(wire
-		(pts
 			(xy 134.62 104.14) (xy 134.62 105.41)
 		)
 		(stroke
@@ -2738,16 +2710,6 @@
 			(type default)
 		)
 		(uuid "058d96d2-3f12-4579-ac6b-83a76c94472c")
-	)
-	(wire
-		(pts
-			(xy 227.33 101.6) (xy 227.33 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "060b2090-2833-45e3-9392-cb72635adb2e")
 	)
 	(wire
 		(pts
@@ -2798,16 +2760,6 @@
 			(type default)
 		)
 		(uuid "0a6d12a1-bad9-4ef4-960d-1416b0856895")
-	)
-	(wire
-		(pts
-			(xy 196.85 83.82) (xy 193.04 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a8d7aca-9b27-434c-9adf-d9b706818875")
 	)
 	(wire
 		(pts
@@ -3071,16 +3023,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 91.44) (xy 193.04 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36bb7422-50b5-46f4-befd-6a21f15452cf")
-	)
-	(wire
-		(pts
 			(xy 40.64 187.96) (xy 53.34 187.96)
 		)
 		(stroke
@@ -3161,16 +3103,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 101.6) (xy 207.01 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d3b156e-4074-4f56-a5dc-783f544a24d6")
-	)
-	(wire
-		(pts
 			(xy 180.34 140.97) (xy 182.88 140.97)
 		)
 		(stroke
@@ -3178,16 +3110,6 @@
 			(type default)
 		)
 		(uuid "4d73615e-4f3f-4568-ba2d-40504f55540f")
-	)
-	(wire
-		(pts
-			(xy 201.93 104.14) (xy 209.55 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d79f696-fa5c-43fe-a663-fe2cbf8a9a38")
 	)
 	(wire
 		(pts
@@ -3218,16 +3140,6 @@
 			(type default)
 		)
 		(uuid "50e2a43f-5ec2-462e-9ea3-e92a9df6c47e")
-	)
-	(wire
-		(pts
-			(xy 196.85 104.14) (xy 196.85 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53953519-36db-4bc8-a5ef-f3b7bd48c413")
 	)
 	(wire
 		(pts
@@ -3331,16 +3243,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 101.6) (xy 227.33 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "636a0db5-51c3-4832-9ad4-433c8a9b147f")
-	)
-	(wire
-		(pts
 			(xy 81.28 62.23) (xy 81.28 55.88)
 		)
 		(stroke
@@ -3431,16 +3333,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 87.63) (xy 200.66 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74ceadd4-3752-4a06-9f4a-068d5229b515")
-	)
-	(wire
-		(pts
 			(xy 182.88 140.97) (xy 182.88 137.16)
 		)
 		(stroke
@@ -3488,16 +3380,6 @@
 			(type default)
 		)
 		(uuid "7a37fce7-92d9-496a-9b35-1223354fecc4")
-	)
-	(wire
-		(pts
-			(xy 201.93 104.14) (xy 196.85 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bb18d6d-652e-4875-9e77-20b00606fbda")
 	)
 	(wire
 		(pts
@@ -3598,16 +3480,6 @@
 			(type default)
 		)
 		(uuid "8ef02d2b-c0bf-4934-90e6-1aa14b6603dd")
-	)
-	(wire
-		(pts
-			(xy 171.45 101.6) (xy 181.61 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fb81a84-cdab-4ccf-b2c6-636a239b8878")
 	)
 	(wire
 		(pts
@@ -3841,16 +3713,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 92.71) (xy 184.15 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "baf9495b-0980-472a-8c58-e71b3999e301")
-	)
-	(wire
-		(pts
 			(xy 134.62 58.42) (xy 134.62 26.67)
 		)
 		(stroke
@@ -3951,16 +3813,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 92.71) (xy 193.04 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c49196e6-8da2-4598-beba-06c02a475d4f")
-	)
-	(wire
-		(pts
 			(xy 233.68 77.47) (xy 233.68 83.82)
 		)
 		(stroke
@@ -4001,16 +3853,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 101.6) (xy 209.55 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d04469fb-684d-4ea2-a872-c3b7bf2777ac")
-	)
-	(wire
-		(pts
 			(xy 143.51 180.34) (xy 156.21 180.34)
 		)
 		(stroke
@@ -4018,16 +3860,6 @@
 			(type default)
 		)
 		(uuid "d080a6b3-f0c1-41c1-81ca-4c40eab06089")
-	)
-	(wire
-		(pts
-			(xy 227.33 119.38) (xy 224.79 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0aad022-cc5d-47de-8670-dcc158e347dc")
 	)
 	(wire
 		(pts
@@ -4058,16 +3890,6 @@
 			(type default)
 		)
 		(uuid "d164c473-b619-40f2-9228-82a7c579da04")
-	)
-	(wire
-		(pts
-			(xy 207.01 119.38) (xy 209.55 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d18c6e96-e7c1-4211-91e0-7203689bb6fc")
 	)
 	(wire
 		(pts
@@ -4121,16 +3943,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 99.06) (xy 209.55 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d642cde9-1274-4e28-9154-4e14cf1af797")
-	)
-	(wire
-		(pts
 			(xy 43.18 38.1) (xy 46.99 38.1)
 		)
 		(stroke
@@ -4168,16 +3980,6 @@
 			(type default)
 		)
 		(uuid "d9317da9-93d7-4e46-afee-425e0dba371b")
-	)
-	(wire
-		(pts
-			(xy 181.61 101.6) (xy 193.04 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9a05a8b-e143-45ec-bedb-33378b775334")
 	)
 	(wire
 		(pts
@@ -4301,16 +4103,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 91.44) (xy 181.61 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9357e48-66f1-4682-941c-498580da96b5")
-	)
-	(wire
-		(pts
 			(xy 83.82 85.09) (xy 83.82 96.52)
 		)
 		(stroke
@@ -4401,16 +4193,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 92.71) (xy 184.15 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f552df5d-5b74-425b-a8ad-2ac8cfadb0e0")
-	)
-	(wire
-		(pts
 			(xy 59.69 104.14) (xy 59.69 105.41)
 		)
 		(stroke
@@ -4421,16 +4203,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 92.71) (xy 193.04 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f81af973-08d4-4f0a-b90b-12b02e702296")
-	)
-	(wire
-		(pts
 			(xy 83.82 26.67) (xy 83.82 27.94)
 		)
 		(stroke
@@ -4438,16 +4210,6 @@
 			(type default)
 		)
 		(uuid "f959a7a1-e9a7-442a-b573-46c5c182f12f")
-	)
-	(wire
-		(pts
-			(xy 181.61 83.82) (xy 193.04 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fad09796-79b8-4495-a1c5-c5b89fa43a2c")
 	)
 	(wire
 		(pts
@@ -4468,16 +4230,6 @@
 			(type default)
 		)
 		(uuid "fc3b2b5f-79d5-4ce2-8772-1f12400a30cb")
-	)
-	(wire
-		(pts
-			(xy 207.01 101.6) (xy 207.01 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc93e5c3-334a-4575-bc05-b2b0ed6a4465")
 	)
 	(wire
 		(pts
@@ -4696,7 +4448,7 @@
 		)
 		(uuid "78deadc6-33c4-47c4-ba43-6c4f79074246")
 	)
-	(hierarchical_label "TX_MIX_EN"
+	(hierarchical_label "~{TX_MIX_EN}"
 		(shape input)
 		(at 214.63 71.12 180)
 		(effects
@@ -4718,118 +4470,123 @@
 		)
 		(uuid "d0347f14-6237-45ef-8b52-9b14b5d3f7ee")
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 220.98 119.38 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "006cb9bb-a973-4072-9e00-946034e844db")
-		(property "Reference" "C192"
-			(at 220.98 124.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+	(wire
+		(pts
+			(xy 171.45 101.6) (xy 209.55 101.6)
 		)
-		(property "Value" "1 uF"
-			(at 220.98 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 220.98 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
+		(uuid "eadae638-7209-413d-b843-475fe1159392")
+	)
+	(wire
+		(pts
+			(xy 227.33 101.6) (xy 233.68 101.6)
 		)
-		(property "Datasheet" ""
-			(at 220.98 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Description" "CAP CER 1UF 10V X5R 0201"
-			(at 260.35 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
+		(uuid "822c5aca-e39b-4430-930b-7f0ae65d8efe")
+	)
+	(wire
+		(pts
+			(xy 209.55 96.52) (xy 208.28 96.52)
 		)
-		(property "Manufacturer" "Murata"
-			(at 260.35 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Part Number" "GRM033R61A105ME44D"
-			(at 260.35 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
+		(uuid "0022958e-6ddd-4155-afba-ae37baf0eaae")
+	)
+	(wire
+		(pts
+			(xy 209.55 99.06) (xy 208.28 99.06)
 		)
-		(property "Substitution" "GRM033R61A105ME44*, GRM033R61C105ME15*, Samsung CL03A105MO3NRN*"
-			(at 220.98 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(pin "1"
-			(uuid "3384bf8b-3cd9-4f3c-a373-925ae58f8c18")
+		(uuid "8e28783d-af49-4860-a450-1dbe955a86c3")
+	)
+	(wire
+		(pts
+			(xy 209.55 104.14) (xy 208.28 104.14)
 		)
-		(pin "2"
-			(uuid "8ed6f230-d0da-4b7d-a3a6-293daa433135")
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "C192")
-					(unit 1)
-				)
-			)
+		(uuid "7c664c1c-b56d-4479-8038-55c48a60f93e")
+	)
+	(wire
+		(pts
+			(xy 209.55 106.68) (xy 208.28 106.68)
 		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3dba3c4-b654-4531-b7ce-4228462d1994")
+	)
+	(wire
+		(pts
+			(xy 208.28 96.52) (xy 208.28 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a56aa482-5fec-4380-bd68-2bf98518eb6b")
+	)
+	(wire
+		(pts
+			(xy 208.28 99.06) (xy 208.28 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "077a1acc-f391-4300-b9a1-c5f451539fb7")
+	)
+	(wire
+		(pts
+			(xy 208.28 104.14) (xy 208.28 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd46ca67-e043-4b73-8312-76095f98dd43")
+	)
+	(wire
+		(pts
+			(xy 208.28 106.68) (xy 208.28 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4c169e1-fbf4-4038-92d7-1c19dca6bbdf")
+	)
+	(junction
+		(at 208.28 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f58ed26-a098-44ef-ad7d-ed2383233715")
+	)
+	(junction
+		(at 208.28 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b625f906-945b-47ac-a1ea-c36118eff3ac")
+	)
+	(junction
+		(at 208.28 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a878783-208a-4d4d-93d2-5efc7c2aa945")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5673,7 +5430,7 @@
 		)
 	)
 	(symbol
-		(lib_id "praline:BGB741L7ESD")
+		(lib_id "praline:TRF37A73")
 		(at 217.17 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -5693,7 +5450,7 @@
 				)
 			)
 		)
-		(property "Value" "BGB741L7ESD"
+		(property "Value" "TRF37A73"
 			(at 208.28 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5703,7 +5460,7 @@
 				)
 			)
 		)
-		(property "Footprint" "praline:TSLP-7-1"
+		(property "Footprint" "praline:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
 			(at 217.17 111.252 0)
 			(hide yes)
 			(show_name no)
@@ -5714,7 +5471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BGB741L7ESD-DataSheet-v03_01-EN.pdf?fileId=5546d46265f064ff016638972c994ed7"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/trf37a73.pdf"
 			(at 217.17 113.792 0)
 			(hide yes)
 			(show_name no)
@@ -5725,7 +5482,7 @@
 				)
 			)
 		)
-		(property "Description" "IC AMP CELL 50MHZ-3.5GHZ TSLP7-1"
+		(property "Description" "IC RF AMP 1MHZ-6GHZ 8WSON"
 			(at 217.17 116.332 0)
 			(hide yes)
 			(show_name no)
@@ -5736,7 +5493,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon"
+		(property "Manufacturer" "Texas Instruments"
 			(at 217.17 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5747,7 +5504,7 @@
 				)
 			)
 		)
-		(property "Part Number" "BGB741L7ESDE6327XTSA1"
+		(property "Part Number" "TRF37A73IDSGR"
 			(at 217.17 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5757,27 +5514,33 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "d3464238-93cb-46b6-9a9d-3b0b030eadcb")
 		)
 		(pin "1"
-			(uuid "956723bb-767c-43db-916a-7379895d96fd")
-		)
-		(pin "4"
-			(uuid "e4f5bff0-3cb2-430d-b8ad-69011aca5cb8")
-		)
-		(pin "6"
-			(uuid "fc87a143-a2bd-4d93-9693-e8985f356956")
-		)
-		(pin "7"
-			(uuid "18183b61-8626-4f69-bda7-e8141ffbdf91")
-		)
-		(pin "5"
-			(uuid "467ef9d4-e4a6-497a-ae91-202dbeb63d92")
+			(uuid "b5aa7576-5ea3-48ac-8c79-fab678eb5b5e")
 		)
 		(pin "2"
-			(uuid "a3faa763-e66f-45a3-ba30-8a773ac7aa41")
+			(uuid "e2bcbc1e-b518-462d-8836-fad219dd096f")
+		)
+		(pin "3"
+			(uuid "bbc2328f-1edc-4fc6-b8cc-8616cd419417")
+		)
+		(pin "4"
+			(uuid "7dca1b80-5d71-4f09-a912-f92c73e4f7c9")
+		)
+		(pin "5"
+			(uuid "f25422f5-6ac5-4567-93f8-d967a39b15ff")
+		)
+		(pin "6"
+			(uuid "00ae9356-3f9a-4c4a-aa6a-6d9792b97259")
+		)
+		(pin "7"
+			(uuid "daa919c7-b08d-4081-b96e-0ab38d9bcbac")
+		)
+		(pin "8"
+			(uuid "f3e6fdc3-d348-4374-bf31-567a378a1725")
+		)
+		(pin "9"
+			(uuid "cabb8576-470d-4262-83f1-32287ded052f")
 		)
 		(instances
 			(project "q-radio"
@@ -6013,132 +5776,6 @@
 			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
 					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 193.04 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16b71377-3aa8-4936-a3b7-c6df8c600de4")
-		(property "Reference" "L34"
-			(at 191.77 96.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "33 nH"
-			(at 191.77 99.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0201_0603Metric"
-			(at 193.04 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "FIXED IND 33NH 120MA 2.95OHM SMD"
-			(at 193.04 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 193.04 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "LQP03TN33NJ02D"
-			(at 193.04 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" ""
-			(at 193.04 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitution" "LQP03TN56NH02D"
-			(at 193.04 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9798bea5-b780-4a04-93d3-d87283e20d74")
-		)
-		(pin "2"
-			(uuid "28ace1c8-1e0b-4872-bafb-cec6d8a9c84a")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "L34")
 					(unit 1)
 				)
 			)
@@ -9137,197 +8774,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VAA")
-		(at 200.66 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "57a64ae4-dd50-4ac9-a814-ed5ffe7f2015")
-		(property "Reference" "#PWR0349"
-			(at 200.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VAA"
-			(at 200.66 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VAA\""
-			(at 200.66 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9498978e-ae15-47db-aed4-7dbc1d23d5dc")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "#PWR0349")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 213.36 119.38 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59153bef-0234-4a0c-8d18-0568e803dcae")
-		(property "Reference" "R134"
-			(at 213.36 125.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "180"
-			(at 213.36 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 213.36 117.602 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 180 OHM 5% 1/20W 0201"
-			(at 213.36 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 213.36 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitution" "any equivalent"
-			(at 213.36 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "RC0201JR-07180RL"
-			(at 213.36 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dbfc8ede-94e8-4c6e-be47-7097033fbef3")
-		)
-		(pin "2"
-			(uuid "710caf59-8e2c-4b06-9af7-0e771045cc29")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "R134")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 254 113.03 0)
 		(unit 1)
@@ -9485,7 +8931,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 201.93 111.76 0)
+		(at 208.28 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9496,7 +8942,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b939eec-f516-45a7-97e6-a735c1f65a43")
 		(property "Reference" "#PWR0348"
-			(at 201.93 118.11 0)
+			(at 208.28 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9507,7 +8953,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 116.84 0)
+			(at 208.28 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9517,7 +8963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 111.76 0)
+			(at 208.28 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9528,7 +8974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 111.76 0)
+			(at 208.28 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9539,7 +8985,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 201.93 111.76 0)
+			(at 208.28 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9556,121 +9002,6 @@
 			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
 					(reference "#PWR0348")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 200.66 83.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5efea175-4c56-4ced-9c24-39561a3e6d21")
-		(property "Reference" "R135"
-			(at 203.2 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "12k"
-			(at 203.2 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 202.438 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 12K OHM 1% 1/20W 0201"
-			(at 200.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "RC0201FR-0712KL"
-			(at 200.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitution" "any equivalent"
-			(at 200.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 200.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22706d75-534f-4de9-81c4-bb025058b424")
-		)
-		(pin "2"
-			(uuid "348ad58e-1718-4ff1-a7d0-f596875b64d8")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "R135")
 					(unit 1)
 				)
 			)
@@ -10742,121 +10073,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 184.15 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "85048508-e828-4665-8f04-c4293431b9f4")
-		(property "Reference" "C195"
-			(at 180.34 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1 uF"
-			(at 180.34 107.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" "CAP CER 1UF 10V X5R 0201"
-			(at 260.35 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 260.35 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Part Number" "GRM033R61A105ME44D"
-			(at 260.35 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Substitution" "GRM033R61A105ME44*, GRM033R61C105ME15*, Samsung CL03A105MO3NRN*"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ead6d5f-f58f-4897-aa04-5d8022fa13ec")
-		)
-		(pin "2"
-			(uuid "63108283-ab8f-4159-93c6-475a5afd41dd")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "C195")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 97.79 31.75 0)
 		(mirror y)
 		(unit 1)
@@ -11609,7 +10825,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "18 nH"
+		(property "Value" "56 nH"
 			(at 243.84 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11664,7 +10880,7 @@
 				)
 			)
 		)
-		(property "Part Number" "LQP03TN18NJ02D"
+		(property "Part Number" "LQP03TN56NJ02D"
 			(at 245.11 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -11722,7 +10938,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "943be433-82cd-46ea-9664-0f7f57af2e25")
 		(property "Reference" "R133"
@@ -12568,122 +11784,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 181.61 87.63 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a59a1522-883d-4e84-8f34-cd5b793e8056")
-		(property "Reference" "R137"
-			(at 179.07 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "470"
-			(at 179.07 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" "RES 470 OHM 5% 1/20W 0201"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Part Number" "RC0201JR-07470RL"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Substitution" "any equivalent"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bc0b2b8-3cd9-4359-a1e8-51653d1e736d")
-		)
-		(pin "2"
-			(uuid "dc6156bc-ab94-4b47-9cfd-7ce7278ec169")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "R137")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 161.29 39.37 0)
 		(mirror y)
 		(unit 1)
@@ -12991,121 +12091,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 201.93 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ab070e1c-bcd5-4847-9332-1d300b82d023")
-		(property "Reference" "C194"
-			(at 198.12 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1 uF"
-			(at 198.12 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 201.93 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" "CAP CER 1UF 10V X5R 0201"
-			(at 278.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 278.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Part Number" "GRM033R61A105ME44D"
-			(at 278.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Substitution" "GRM033R61A105ME44*, GRM033R61C105ME15*, Samsung CL03A105MO3NRN*"
-			(at 201.93 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "51964f14-fbce-4dbe-ba85-c39a16ef3c2d")
-		)
-		(pin "2"
-			(uuid "10d37833-b7aa-466c-a407-4d365d35edb4")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "C194")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 233.68 87.63 0)
 		(mirror x)
@@ -13129,7 +12114,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "220"
 			(at 231.14 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13184,7 +12169,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0201JR-07470RL"
+		(property "Part Number" "RC0201JR-07220RL"
 			(at 233.68 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13914,121 +12899,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 193.04 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c5a2e283-330e-44a3-aa44-792dffc91802")
-		(property "Reference" "L33"
-			(at 191.77 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100 uH"
-			(at 191.77 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "praline:L_TDK_MLZ2012_h1.25mm"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" "FIXED IND 100UH 140MA 3.5OHM SMD"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Manufacturer" "TDK"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Part Number" "MLZ2012N101LT000"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Substitution" "MLZ2012N101LTD25"
-			(at 193.04 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f603a58-d251-4d49-bd5c-507a28bbc7d4")
-		)
-		(pin "2"
-			(uuid "d76c49fb-5f92-4ba6-bb30-e8c9b2ec35f4")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "L33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 83.82 40.64 0)
 		(mirror x)
@@ -14383,85 +13253,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 184.15 118.11 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd867504-09f1-407e-9eed-a471d5b91fbe")
-		(property "Reference" "#PWR0350"
-			(at 184.15 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a60c7796-f6e9-4967-9c7f-7d0d957ac4ca")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "#PWR0350")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 77.47 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -14763,122 +13554,6 @@
 			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 181.61 97.79 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d3594864-d039-4958-9ace-4b6730dc70a7")
-		(property "Reference" "R138"
-			(at 179.07 96.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1k"
-			(at 179.07 99.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 181.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" "RES 1K OHM 1% 1/20W 0201"
-			(at 181.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 181.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Part Number" "RC0201FR-071KL"
-			(at 181.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Substitution" "any equivalent"
-			(at 181.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a88d91b-cb59-4cd4-9f47-c0e2da600791")
-		)
-		(pin "2"
-			(uuid "13e5efa2-7a43-47c7-b3f8-fe3584e2a681")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "R138")
 					(unit 1)
 				)
 			)
@@ -16199,121 +14874,6 @@
 			(project "q-radio"
 				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
 					(reference "R147")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 184.15 114.3 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "f7d428e5-f0ea-4600-a50f-fab067431e27")
-		(property "Reference" "R136"
-			(at 181.61 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "220"
-			(at 181.61 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 182.372 114.3 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 220 OHM 5% 1/20W 0201"
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "RC0201JR-07220RL"
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Substitution" "any equivalent"
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5864faaa-79c8-426c-bc1b-d11269f23a24")
-		)
-		(pin "2"
-			(uuid "44a51b78-140f-4cc4-98c1-c71b232566f1")
-		)
-		(instances
-			(project "q-radio"
-				(path "/dba4afc6-760f-46cb-a936-032b76448f03/786d04ae-a477-4586-9df0-2e24f8eeece5"
-					(reference "R136")
 					(unit 1)
 				)
 			)

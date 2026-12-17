@@ -12,7 +12,7 @@
 		(comment 1 "${LICENSE}")
 	)
 	(lib_symbols
-		(symbol "74xGxx:74LVC1G08"
+		(symbol "74xGxx:74LVC1G00"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -28,7 +28,7 @@
 					)
 				)
 			)
-			(property "Value" "74LVC1G08"
+			(property "Value" "74LVC1G00"
 				(at 7.62 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -49,7 +49,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -60,7 +60,7 @@
 					)
 				)
 			)
-			(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(property "Description" "Single NAND Gate, Low-Voltage CMOS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -71,7 +71,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Single Gate AND LVC CMOS"
+			(property "ki_keywords" "Single Gate NAND LVC CMOS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -93,7 +93,7 @@
 					)
 				)
 			)
-			(symbol "74LVC1G08_0_1"
+			(symbol "74LVC1G00_0_1"
 				(arc
 					(start 0 5.08)
 					(mid 5.0579 0)
@@ -119,7 +119,7 @@
 					)
 				)
 			)
-			(symbol "74LVC1G08_1_1"
+			(symbol "74LVC1G00_1_1"
 				(pin input line
 					(at -15.24 2.54 0)
 					(length 7.62)
@@ -174,7 +174,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 12.7 0 180)
 					(length 7.62)
 					(name ""
@@ -3633,7 +3633,7 @@
 		)
 		(uuid "3c4d020d-d90f-4238-8dbe-abffd6a7f001")
 	)
-	(hierarchical_label "TX_MIX_EN"
+	(hierarchical_label "~{TX_MIX_EN}"
 		(shape output)
 		(at 229.87 45.72 0)
 		(effects
@@ -3801,7 +3801,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G08")
+		(lib_id "74xGxx:74LVC1G00")
 		(at 205.74 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -3822,7 +3822,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC1G08"
+		(property "Value" "74LVC1G00"
 			(at 217.17 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3843,7 +3843,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.umw-ic.com/static/pdf/a9de4748467d05723a3158203f0b9cbb.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g00.pdf"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3854,7 +3854,7 @@
 				)
 			)
 		)
-		(property "Description" "IC GATE AND 1CH 2-INP SC70-5"
+		(property "Description" "IC GATE NAND 1CH 2-INP SC70-5"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3865,7 +3865,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UMW"
+		(property "Manufacturer" "Texas Instruments"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3876,7 +3876,7 @@
 				)
 			)
 		)
-		(property "Part Number" "SN74LVC1G08DCKR"
+		(property "Part Number" "SN74LVC1G00DCKR"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3887,7 +3887,7 @@
 				)
 			)
 		)
-		(property "Substitution" "TI SN74LVC1G08DCKR"
+		(property "Substitution" "*74LVC1G00* SC-70-5"
 			(at 205.74 45.72 0)
 			(hide yes)
 			(show_name no)

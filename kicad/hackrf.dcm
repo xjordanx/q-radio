@@ -10,6 +10,12 @@ D Diode zener
 K DEV DIODE
 $ENDCMP
 #
+$CMP GRF2013
+D Broadband linear gain block, 0.01 to 9 GHz, DFN-6 1.5x1.5 mm
+K RF LNA gain block
+F https://www.guerrilla-rf.com/includes/prodFiles/2013/GRF2013DS.pdf
+$ENDCMP
+#
 $CMP R-SHORTED
 D Resistor with PCB trace short
 K R DEV

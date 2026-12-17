@@ -924,7 +924,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "praline:MXD8638"
+		(symbol "praline:BGS13SN8"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -940,7 +940,7 @@
 					)
 				)
 			)
-			(property "Value" "MXD8638"
+			(property "Value" "BGS13SN8"
 				(at 7.62 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -950,7 +950,7 @@
 					)
 				)
 			)
-			(property "Footprint" "praline:MXD8638"
+			(property "Footprint" "praline:Infineon_PG-TSNP-8-1_1.1x1.1mm_P0.4mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -961,7 +961,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912121108_Maxscend-MXD8638_C285558.pdf"
+			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgs13sn8-datasheet-en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -994,7 +994,7 @@
 					)
 				)
 			)
-			(symbol "MXD8638_1_1"
+			(symbol "BGS13SN8_1_1"
 				(rectangle
 					(start -6.35 5.08)
 					(end 6.35 -5.08)
@@ -1004,114 +1004,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-				(pin input line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "V1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "RF3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 -2.54 180)
-					(length 2.54)
-					(name "RF1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "ANT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "RF2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 				(pin power_in line
@@ -1124,7 +1016,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1142,7 +1034,25 @@
 							)
 						)
 					)
-					(number "8"
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "V1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1151,9 +1061,80 @@
 					)
 				)
 				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "RF3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "RF1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "RFin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "RF2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
-					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -1161,7 +1142,7 @@
 							)
 						)
 					)
-					(number "9"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2974,7 +2955,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MXD8546F"
+		(property "Value" "MXD8546FA"
 			(at 89.8241 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3029,7 +3010,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MXD8546F"
+		(property "Part Number" "MXD8546FA"
 			(at 87.63 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4783,7 +4764,7 @@
 		)
 	)
 	(symbol
-		(lib_id "praline:MXD8638")
+		(lib_id "praline:BGS13SN8")
 		(at 219.71 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -4804,7 +4785,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MXD8638C"
+		(property "Value" "BGS13SN8"
 			(at 199.39 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4815,7 +4796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "praline:MXD8638C"
+		(property "Footprint" "praline:Infineon_PG-TSNP-8-1_1.1x1.1mm_P0.4mm"
 			(at 219.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4826,7 +4807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C285557.pdf"
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/30/49/infineon-bgs13sn8-datasheet-en.pdf"
 			(at 219.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4848,7 +4829,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Maxscend"
+		(property "Manufacturer" "Infineon"
 			(at 219.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4859,7 +4840,7 @@
 				)
 			)
 		)
-		(property "Part Number" "MXD8638C"
+		(property "Part Number" "BGS13SN8E6327XTSA1"
 			(at 219.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4869,33 +4850,30 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "5"
-			(uuid "7121be49-89fe-4908-b739-fcf34fb1a5bc")
-		)
-		(pin "3"
-			(uuid "4fe1014a-d172-4997-b52a-df8189372cdf")
-		)
-		(pin "4"
-			(uuid "15897295-d5e7-43c9-b8f5-bf03ae761eee")
-		)
-		(pin "8"
-			(uuid "1f395f8f-9dbd-4bca-a225-47e0b4a1f9f1")
-		)
-		(pin "7"
-			(uuid "4769c666-8f0d-4a36-baad-5b4f4cbdaf3c")
-		)
-		(pin "9"
-			(uuid "62a0ebdf-7690-4331-9768-ce4913304efe")
 		)
 		(pin "1"
-			(uuid "ebe88d9b-86af-4e03-b1f6-2cf34c57a88d")
+			(uuid "780dcf66-7deb-4236-95b7-e420e701d8f9")
 		)
 		(pin "2"
-			(uuid "39fe9097-d22d-4796-9546-e4e65acaaac3")
+			(uuid "59685ef1-0228-456f-a2ad-9aa1b91d329a")
+		)
+		(pin "3"
+			(uuid "4ac10389-3da7-4154-b333-52eb9296a9e3")
+		)
+		(pin "4"
+			(uuid "8f735ea3-28b6-49bc-82b1-d1d37600a4e4")
+		)
+		(pin "5"
+			(uuid "1e77a766-ba5d-4ee6-b1ea-253df98c3837")
 		)
 		(pin "6"
-			(uuid "5db73afc-4110-4793-ab64-0676ceab0fcf")
+			(uuid "e12defec-7640-4dcc-8bf6-dc1ed5e19cb3")
+		)
+		(pin "7"
+			(uuid "9fbec831-910c-43e4-8105-e8c4bc9bacb7")
+		)
+		(pin "8"
+			(uuid "f60196c2-f1f8-4eb5-a60e-ad1e9131d5df")
 		)
 		(instances
 			(project "q-radio"

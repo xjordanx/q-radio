@@ -874,7 +874,43 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "Config": [
+        "CDONE",
+        "~{CRESET}",
+        "~{SPI_CS}"
+      ],
+      "IQ": [
+        "I+",
+        "I-",
+        "Q+",
+        "Q-"
+      ],
+      "MAX2831": [
+        "~{SHDN}",
+        "~{CS}",
+        "RXHP",
+        "RXTX",
+        "LD",
+        "RSSI"
+      ],
+      "RFFC5072": [
+        "SDATA",
+        "SCLK",
+        "~{EN}",
+        "~{RESET}",
+        "ENBL",
+        "LD"
+      ],
+      "Trigger": [
+        "IN",
+        "OUT"
+      ],
+      "USB2": [
+        "D+",
+        "D-"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
